@@ -78,7 +78,7 @@ ARG WSO2_SERVER_HOME=${USER_HOME}/${WSO2_SERVER}
 # Hosted wso2is-7.3.0 distribution URL.
 ARG WSO2_SERVER_DIST_URL=https://github.com/wso2/${WSO2_SERVER_REPOSITORY}/releases/download/v${WSO2_SERVER_VERSION}/${WSO2_SERVER}.zip
 # Build arguments for external artifacts.
-ARG DNS_JAVA_VERSION=3.6.1
+ARG DNS_JAVA_VERSION=3.7.1
 # Build argument for MOTD.
 ARG MOTD='printf "\n\
  Welcome to WSO2 Docker Resources \n\
