@@ -96,7 +96,7 @@ ARG WSO2_SERVER_DIST_URL=https://github.com/wso2/${WSO2_SERVER_REPOSITORY}/relea
 # Optional product ZIP inside the build context, used instead of WSO2_SERVER_DIST_URL.
 ARG BINARY_PATH
 # Build arguments for external artifacts.
-ARG DNS_JAVA_VERSION=3.6.1
+ARG DNS_JAVA_VERSION=3.7.1
 # Build argument for MOTD.
 ARG MOTD='printf "\n\
 Welcome to WSO2 Docker resources.\n\
