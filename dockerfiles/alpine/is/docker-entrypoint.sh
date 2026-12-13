@@ -43,6 +43,6 @@ trap 'stop_handler' SIGTERM SIGINT
 
 # Start WSO2 Carbon server.
 echo "Start WSO2 Carbon server" >&2
-sh ${WSO2_SERVER_HOME}/bin/wso2server.sh -Djava.util.prefs.systemRoot=/home/wso2carbon/.java -Djava.util.prefs.userRoot=/home/wso2carbon/.java/.userPrefs "$@" &
+sh ${WSO2_SERVER_HOME}/bin/wso2server.sh -Djava.util.prefs.systemRoot=/home/wso2carbon/.java -Djava.util.prefs.userRoot=/home/wso2carbon "$@" &
 server_pid=$!
 wait "${server_pid}"
